@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dothantreeservices.com/sitemap.xml
